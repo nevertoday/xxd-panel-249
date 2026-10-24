@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 249｜Atmospheric Pixel: compresses a photo into one quiet moment of an imagined retro game world — low-resolution pixels, a limited soft pastel palette of misty blue, pale cyan, mint green, cream yellow, warm beige and soft pink drawn from the photo, gentle colour blocks, clear silhouettes, light dithering and grain, the subject small, distant or off-centre while sky, fog, water or empty space fill most of the frame, and a little pixel or fine label text. Not a plain pixel filter or 8-bit screenshot. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-249 or asks for atmospheric, dreamy or cozy pixel art from a photo.",
+  "short_description": "氛围像素：把照片主体收成低分辨率、柔和色块和高留白的像素记忆",
+  "zh-CN": {
+    "name": "氛围像素",
+    "tagline": "把照片里的一个瞬间压成复古游戏世界里安静的一格：低分辨率、柔和色块、大片留白。",
+    "look": "主体被压成低分辨率像素，用有限的柔和色块和清楚的剪影搭出来，带一点像素抖动和颗粒，像记忆里某个复古游戏世界的安静片刻，而不是给照片套了像素滤镜。颜色从照片里取出最有生气的几种，改成雾蓝、淡青、薄荷绿、奶油黄、暖米和柔粉，对比低、清透、温暖。主体很小、偏心或推到远处，天空、雾、水面或空白占去大半画面。可以有一小行像素字体或细小标注。",
+    "traits": ["氛围像素", "低分辨率", "柔和色块", "剪影", "高留白", "复古粉彩"],
+    "good": [
+      "剪影清楚、带天空或水面的场景：湖边小屋、海上灯塔、山脊上的人、一座桥",
+      "安静、带点孤独感的片刻：黄昏的车站、雾里的一棵树、空旷的海滩",
+      "想做成游戏感壁纸或头像背景的风景照"
+    ],
+    "poor": [
+      "需要看清细节或人脸的照片，像素会把它们抹掉",
+      "信息很满的城市街景、人群、室内杂物",
+      "想要普通像素滤镜、8-bit 游戏截图或高饱和卡通效果的需求"
+    ]
+  },
+  "en": {
+    "name": "Atmospheric Pixel",
+    "tagline": "Compresses a moment of your photo into a quiet retro-game scene: low resolution, soft colour, open space.",
+    "look": "The subject is reduced to low-resolution pixels, built from a few soft colour blocks and a clear silhouette with a little dithering and grain, like a quiet moment from a remembered retro game world rather than a photo run through a pixel filter. The liveliest colours in the photo become misty blue, pale cyan, mint green, cream yellow, warm beige and soft pink, low in contrast, clear and warm. The subject is small, off-centre or pushed into the distance, while sky, fog, water or empty space take up most of the image. A short line of pixel type or a fine small label can be added.",
+    "traits": ["Atmospheric pixel art", "Low resolution", "Soft colour blocks", "Silhouette", "High negative space", "Retro pastel"],
+    "good": [
+      "Scenes with a clear silhouette and sky or water: a lakeside hut, a lighthouse at sea, a figure on a ridge, a bridge",
+      "Quiet, slightly lonely moments: a station at dusk, a tree in fog, an empty beach",
+      "Landscape photos you want as a game-like wallpaper or avatar background"
+    ],
+    "poor": [
+      "Photos where detail or faces must be readable; the pixels wipe them out",
+      "Information-packed street views, crowds, cluttered interiors",
+      "Requests for a plain pixel filter, an 8-bit game screenshot or a high-saturation cartoon look"
+    ]
+  },
+  "ja": {
+    "name": "雰囲気ピクセル",
+    "tagline": "写真の一瞬を、レトロゲームの世界の静かな一コマにします。低解像度、やわらかな色面、広い余白。",
+    "look": "主役は低解像度のピクセルになり、限られたやわらかな色面とはっきりしたシルエットで組み立てられ、ディザや粒子が少し入ります。写真にピクセルフィルターをかけたのではなく、記憶の中のレトロゲームの世界にある静かな一瞬のように見えます。写真のいちばん生き生きした色を、霧のような青、淡い水色、ミントグリーン、クリームイエロー、温かいベージュ、やわらかなピンクに変え、コントラストは低く、澄んで温かい印象にします。主役は小さく、中心からずれたり遠くに置かれたりし、空や霧、水面、余白が画面の大半を占めます。ピクセルフォントや小さな注記を一行添えることもできます。",
+    "traits": ["雰囲気ピクセルアート", "低解像度", "やわらかな色面", "シルエット", "広い余白", "レトロパステル"],
+    "good": [
+      "シルエットがはっきりし、空や水面のある風景：湖畔の小屋、海の灯台、尾根の上の人、橋",
+      "静かで少し寂しげな瞬間：夕暮れの駅、霧の中の木、誰もいない浜辺",
+      "ゲームのような壁紙やアイコンの背景にしたい風景写真"
+    ],
+    "poor": [
+      "細部や顔が読み取れる必要がある写真（ピクセルで消えてしまいます）",
+      "情報の詰まった街並み、人混み、ものの多い室内",
+      "ふつうのピクセルフィルター、8 ビットのゲーム画面、彩度の高いアニメ調を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "분위기 픽셀",
+    "tagline": "사진 속 한순간을 레트로 게임 세계의 조용한 한 칸으로 압축합니다. 저해상도, 부드러운 색면, 넓은 여백.",
+    "look": "주인공은 저해상도 픽셀로 줄어, 몇 가지 부드러운 색면과 분명한 실루엣으로 짜이고 약간의 디더링과 입자가 더해집니다. 사진에 픽셀 필터를 씌운 것이 아니라 기억 속 레트로 게임 세계의 조용한 한순간처럼 보입니다. 사진에서 가장 생기 있는 색을 안개 낀 파랑, 연한 하늘색, 민트 그린, 크림 노랑, 따뜻한 베이지, 부드러운 분홍으로 바꿔 대비는 낮고 맑고 따뜻하게 둡니다. 주인공은 작게, 중심에서 벗어나거나 멀리 밀려나고 하늘, 안개, 수면, 여백이 화면 대부분을 차지합니다. 픽셀 서체나 작은 설명을 한 줄 넣을 수 있습니다.",
+    "traits": ["분위기 픽셀 아트", "저해상도", "부드러운 색면", "실루엣", "넓은 여백", "레트로 파스텔"],
+    "good": [
+      "실루엣이 분명하고 하늘이나 물이 있는 장면: 호숫가 오두막, 바다 위 등대, 능선 위의 사람, 다리",
+      "조용하고 조금 쓸쓸한 순간: 해 질 녘 기차역, 안개 속 나무, 텅 빈 해변",
+      "게임 같은 배경화면이나 프로필 배경으로 쓰고 싶은 풍경 사진"
+    ],
+    "poor": [
+      "세부나 얼굴이 보여야 하는 사진(픽셀이 지워 버립니다)",
+      "정보가 빽빽한 도시 거리, 인파, 물건이 많은 실내",
+      "평범한 픽셀 필터, 8비트 게임 화면, 채도 높은 만화풍을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "بكسل الأجواء",
+    "tagline": "يضغط لحظة من صورتك في مربع هادئ من عالم ألعاب قديم: دقة منخفضة وكتل لونية ناعمة ومساحات مفتوحة واسعة.",
+    "look": "يُختزل العنصر إلى بكسلات منخفضة الدقة، مبنية من كتل لونية ناعمة قليلة وظلّ واضح مع شيء من التنقيط والحبيبات، كأنه لحظة هادئة من عالم لعبة قديمة في الذاكرة، لا صورة مرّت عبر مرشّح بكسل. تتحول أكثر ألوان الصورة حيوية إلى أزرق ضبابي وسماوي باهت وأخضر نعناعي وأصفر كريمي وبيج دافئ ووردي ناعم، بتباين منخفض وصفاء ودفء. العنصر صغير أو بعيد عن المركز أو مدفوع إلى البعيد، بينما تملأ السماء أو الضباب أو الماء أو الفراغ معظم الصورة. يمكن إضافة سطر قصير بخط بكسلي أو تسمية صغيرة دقيقة.",
+    "traits": ["فن بكسل الأجواء", "دقة منخفضة", "كتل لونية ناعمة", "ظلّ واضح", "فراغ واسع", "باستيل قديم"],
+    "good": [
+      "مشاهد بظلّ واضح وسماء أو ماء: كوخ على بحيرة، منارة في البحر، شخص على قمة تلّ، جسر",
+      "لحظات هادئة فيها شيء من الوحدة: محطة عند الغروب، شجرة في الضباب، شاطئ خالٍ",
+      "صور طبيعة تريدها خلفية شاشة بطابع الألعاب أو خلفية لصورة شخصية"
+    ],
+    "poor": [
+      "صور يجب أن تبقى تفاصيلها أو وجوهها واضحة؛ فالبكسلات تمحوها",
+      "مناظر شوارع مكتظة بالمعلومات، حشود، غرف مزدحمة بالأغراض",
+      "طلب مرشّح بكسل عادي أو لقطة لعبة 8 بت أو مظهر كرتوني عالي التشبع"
+    ]
+  }
+}

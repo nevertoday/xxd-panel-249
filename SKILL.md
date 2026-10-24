@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-249
-description: "Create XXD Panel 249 raster artwork: a faithful photograph paired with an atmospheric pixel-art memory of low-resolution blocks, a soft pastel palette, silhouette and high negative space. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-249 or asks for this 氛围像素 style."
+description: "XXD Panel 249｜Atmospheric Pixel: compresses a photo into one quiet moment of an imagined retro game world — low-resolution pixels, a limited soft pastel palette of misty blue, pale cyan, mint green, cream yellow, warm beige and soft pink drawn from the photo, gentle colour blocks, clear silhouettes, light dithering and grain, the subject small, distant or off-centre while sky, fog, water or empty space fill most of the frame, and a little pixel or fine label text. Not a plain pixel filter or 8-bit screenshot. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-249 or asks for atmospheric, dreamy or cozy pixel art from a photo."
 ---
 
 # XXD Panel 249
