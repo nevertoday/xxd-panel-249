@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 249｜Atmospheric Pixel: compresses a photo into one quiet moment of an imagined retro game world — low-resolution pixels, a limited soft pastel palette of misty blue, pale cyan, mint green, cream yellow, warm beige and soft pink drawn from the photo, gentle colour blocks, clear silhouettes, light dithering and grain, the subject small, distant or off-centre while sky, fog, water or empty space fill most of the frame, and a little pixel or fine label text. Not a plain pixel filter or 8-bit screenshot. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-249 or asks for atmospheric, dreamy or cozy pixel art from a photo.",
-  "short_description": "氛围像素：把照片主体收成低分辨率、柔和色块和高留白的像素记忆",
+  "short_description": "柔雾淡彩景·像素抖动·复古电脑屏保：把照片主体收成低分辨率、柔和色块和高留白的像素记忆",
   "zh-CN": {
-    "name": "氛围像素",
+    "name": "柔雾淡彩景·像素抖动·复古电脑屏保",
+    "old_name": "氛围像素",
+    "open": "风景化成了雾蓝和奶黄的像素小块，看着像隔着毛玻璃回看旧相册。天空空出一大片，小字退到角落里。",
+    "points": [
+      {
+        "title": "换了位置还是那间屋",
+        "text": "雪湖那张的尖顶木屋挪到了偏右，高松也矮了一截。木墙和雪坡都粗成了像素块，可尖屋顶和湖面倒影没走样。留住这两处，怎么变都认得出是同一间屋。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "借一道倒影接上月亮",
+        "text": "海边看月那张，画面空得很大，人和景却接得很紧。三人里中间那人平伸着手，正好对准海面的月光倒影。倒影往上连着满月，隔着大半片海，人和月亮就这么接上了。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "怎么让像素画不生硬？先用有限色板把原色调成雾蓝、奶黄这类淡色。云边再用像素抖动，拿交错的小方点把边界晕开，色块就柔和了。",
+    "trick_prompt": "低分辨率像素画，主体小小一处，大面积留白。提取原图主色调成雾蓝、奶黄、柔粉的粉彩有限色板，云雾边缘用像素抖动过渡，角落配细小像素字。",
+    "when": "天空、水面或者雾气占了大半的风景照：雪地里的木屋、黄昏的土路、海边的月色。",
     "tagline": "把照片里的一个瞬间压成复古游戏世界里安静的一格：低分辨率、柔和色块、大片留白。",
     "look": "主体被压成低分辨率像素，用有限的柔和色块和清楚的剪影搭出来，带一点像素抖动和颗粒，像记忆里某个复古游戏世界的安静片刻，而不是给照片套了像素滤镜。颜色从照片里取出最有生气的几种，改成雾蓝、淡青、薄荷绿、奶油黄、暖米和柔粉，对比低、清透、温暖。主体很小、偏心或推到远处，天空、雾、水面或空白占去大半画面。可以有一小行像素字体或细小标注。",
     "traits": ["氛围像素", "低分辨率", "柔和色块", "剪影", "高留白", "复古粉彩"],
