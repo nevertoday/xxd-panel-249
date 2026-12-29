@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 249｜Atmospheric Pixel: compresses a photo into one quiet moment of an imagined retro game world — low-resolution pixels, a limited soft pastel palette of misty blue, pale cyan, mint green, cream yellow, warm beige and soft pink drawn from the photo, gentle colour blocks, clear silhouettes, light dithering and grain, the subject small, distant or off-centre while sky, fog, water or empty space fill most of the frame, and a little pixel or fine label text. Not a plain pixel filter or 8-bit screenshot. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-249 or asks for atmospheric, dreamy or cozy pixel art from a photo.",
+  "skill_description": "XXD Panel 249｜Pastel Mist Scene · Pixel Dithering · Retro PC Screensaver: compresses a photo into one quiet moment of an imagined retro game world — low-resolution pixels, a limited soft pastel palette of misty blue, pale cyan, mint green, cream yellow, warm beige and soft pink drawn from the photo, gentle colour blocks, clear silhouettes, light dithering and grain, the subject small, distant or off-centre while sky, fog, water or empty space fill most of the frame, and a little pixel or fine label text. Not a plain pixel filter or 8-bit screenshot. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-249 or asks for atmospheric, dreamy or cozy pixel art from a photo. Formerly Atmospheric Pixel.",
   "short_description": "柔雾淡彩景·像素抖动·复古电脑屏保：把照片主体收成低分辨率、柔和色块和高留白的像素记忆",
   "zh-CN": {
     "name": "柔雾淡彩景·像素抖动·复古电脑屏保",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Atmospheric Pixel",
+    "name": "Pastel Mist Scene · Pixel Dithering · Retro PC Screensaver",
+    "old_name": "Atmospheric Pixel",
+    "open": "The landscape breaks into misty blue and cream yellow pixels, like looking back through frosted glass at an old photo album. The sky takes up a broad, open stretch, while the tiny lettering recedes into a corner.",
+    "points": [
+      {
+        "title": "The same cabin, shifted",
+        "text": "In the snowy lake image, the pointed-roof cabin has shifted a little to the right, and the tall pines have become shorter. The wooden walls and snowy slope turn into chunky pixels, but the pointed roof and its reflection in the lake stay true. Keep those two details and you can still recognise the same cabin, however much the scene changes.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "A reflection reaches the moon",
+        "text": "In the seaside moon image, there's plenty of empty space, yet the people and the scenery feel closely linked. The person in the middle of the three stretches out an arm, lining it up with the moonlight reflected on the water. That reflection leads up to the full moon, connecting the people and the moon across most of the sea.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "How do you keep pixel art from feeling stiff? Start with a limited palette and shift the original colours towards soft pastels like misty blue and cream yellow. Then use pixel dithering along the cloud edges: staggered little squares soften the boundary and make the colour blocks feel gentler.",
+    "trick_prompt": "Low-resolution pixel art, a small focal subject with a large area of open space. Take the original photo's main colours and shift them into a pastel limited palette of misty blue, cream yellow, and soft pink. Use pixel dithering to soften the edges of clouds and mist, with tiny pixel lettering in a corner.",
+    "when": "For landscape photos where the sky, water, or mist takes up most of the frame: a cabin in the snow, a dirt road at dusk, or moonlight by the sea.",
     "tagline": "Compresses a moment of your photo into a quiet retro-game scene: low resolution, soft colour, open space.",
     "look": "The subject is reduced to low-resolution pixels, built from a few soft colour blocks and a clear silhouette with a little dithering and grain, like a quiet moment from a remembered retro game world rather than a photo run through a pixel filter. The liveliest colours in the photo become misty blue, pale cyan, mint green, cream yellow, warm beige and soft pink, low in contrast, clear and warm. The subject is small, off-centre or pushed into the distance, while sky, fog, water or empty space take up most of the image. A short line of pixel type or a fine small label can be added.",
     "traits": ["Atmospheric pixel art", "Low resolution", "Soft colour blocks", "Silhouette", "High negative space", "Retro pastel"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "雰囲気ピクセル",
-    "tagline": "写真の一瞬を、レトロゲームの世界の静かな一コマにします。低解像度、やわらかな色面、広い余白。",
+    "name": "霧の淡彩風景・ディザリング・懐かしのスクリーンセーバー",
+    "old_name": "雰囲気ピクセル",
+    "open": "風景は霧がかった青やクリーム色の小さなピクセルになり、すりガラス越しに古いアルバムを見返すようです。空は大きく空け、小さな文字は隅に控えています。",
+    "points": [
+      {
+        "title": "位置が変わっても同じ小屋",
+        "text": "雪の湖の絵では、とがった屋根の木造の小屋がやや右に移り、背の高い松も少し低くなっています。木の壁も雪の斜面もピクセルのかたまりで表現されていますが、とがった屋根と湖面の映り込みはそのままです。この2つを残せば、形が変わっても同じ小屋だとわかります。",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "映り込みで月をつなぐ",
+        "text": "海辺で月を見る絵は、画面に大きな余白がありながら、人と景色がしっかりつながっています。3人のうち真ん中の人が腕を水平に伸ばし、海に映る月の光に向けています。映り込みが満月まで続き、広い海をはさんで人と月がつながっています。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "ピクセル画を硬い印象にしないには？まず限られた色数で、元の色を霧がかった青やクリーム色のような淡い色に調整します。雲の縁にはピクセルディザリングを使い、小さな四角い点を交互に置いて境目をぼかすと、色のかたまりがやわらかくなります。",
+    "trick_prompt": "低解像度のピクセル画。小さなモチーフを1か所に置き、広い余白をとる。元の写真から主な色を取り出し、霧がかった青、クリーム色、やわらかなピンクのパステル調の限られた色数に調整する。雲や霧の縁はピクセルディザリングでなじませ、隅に小さなピクセル文字を添える。",
+    "when": "空や水面、霧が画面の大半を占める風景写真に。雪原の木造小屋、夕暮れの土の道、海辺の月明かりなど。",
+    "tagline": "写真の一瞬を、レトロゲームの世界の静かなひとコマにします。低解像度で、やわらかな色面と広い余白を生かします。",
     "look": "主役は低解像度のピクセルになり、限られたやわらかな色面とはっきりしたシルエットで組み立てられ、ディザや粒子が少し入ります。写真にピクセルフィルターをかけたのではなく、記憶の中のレトロゲームの世界にある静かな一瞬のように見えます。写真のいちばん生き生きした色を、霧のような青、淡い水色、ミントグリーン、クリームイエロー、温かいベージュ、やわらかなピンクに変え、コントラストは低く、澄んで温かい印象にします。主役は小さく、中心からずれたり遠くに置かれたりし、空や霧、水面、余白が画面の大半を占めます。ピクセルフォントや小さな注記を一行添えることもできます。",
-    "traits": ["雰囲気ピクセルアート", "低解像度", "やわらかな色面", "シルエット", "広い余白", "レトロパステル"],
+    "traits": ["雰囲気のあるピクセルアート", "低解像度", "やわらかな色面", "シルエット", "余白の多さ", "レトロなパステルカラー"],
     "good": [
       "シルエットがはっきりし、空や水面のある風景：湖畔の小屋、海の灯台、尾根の上の人、橋",
       "静かで少し寂しげな瞬間：夕暮れの駅、霧の中の木、誰もいない浜辺",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "분위기 픽셀",
-    "tagline": "사진 속 한순간을 레트로 게임 세계의 조용한 한 칸으로 압축합니다. 저해상도, 부드러운 색면, 넓은 여백.",
+    "name": "안개빛 파스텔 풍경 · 픽셀 디더링 · 레트로 화면 보호기",
+    "old_name": "분위기 픽셀",
+    "open": "풍경이 안개빛 푸른색과 우윳빛 노랑의 픽셀 조각으로 바뀌었어요. 뿌연 유리를 통해 오래된 사진첩을 다시 보는 듯해요. 하늘은 넓게 비워 두고, 작은 글씨는 구석으로 물러나 있어요.",
+    "points": [
+      {
+        "title": "자리만 옮겨도 같은 집",
+        "text": "눈 덮인 호수 그림에서는 뾰족 지붕의 나무집이 오른쪽으로 옮겨 갔고, 키 큰 침엽수도 한결 낮아졌어요. 나무 벽과 눈 쌓인 비탈은 큼직한 픽셀 조각으로 바뀌었지만, 뾰족한 지붕과 호수에 비친 모습은 그대로예요. 이 두 특징을 살려 두면 어떻게 바뀌어도 같은 집인 걸 알아볼 수 있어요.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "달까지 이어지는 물그림자",
+        "text": "바닷가에서 달을 보는 그림은 빈 공간이 넓지만, 사람과 풍경은 긴밀하게 이어져 있어요. 세 사람 중 가운데 사람이 팔을 쭉 뻗어 바다에 비친 달빛 쪽을 향해요. 반사된 빛이 위로 올라가 보름달과 이어지면서, 넓은 바다 너머의 사람과 달이 연결돼요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "픽셀 그림을 어떻게 하면 딱딱해 보이지 않게 만들까요? 먼저 제한된 색상 팔레트로 원래 색을 안개빛 푸른색이나 우윳빛 노랑 같은 옅은 색으로 조정해요. 구름 가장자리는 픽셀 디더링으로 처리해요. 작은 사각 점을 엇갈리게 놓아 경계를 번지듯 풀면 색면이 부드러워져요.",
+    "trick_prompt": "저해상도 픽셀 그림, 주인공은 작게, 넓은 여백. 원본 사진의 주요 색조를 안개빛 푸른색, 우윳빛 노랑, 부드러운 분홍색으로 조정한 제한된 파스텔 색상 팔레트, 구름과 안개 가장자리는 픽셀 디더링으로 이어지게 표현, 구석에는 작은 픽셀 글씨.",
+    "when": "하늘이나 수면, 안개가 화면 대부분을 차지하는 풍경 사진에 잘 어울려요. 눈밭의 나무집, 황혼의 흙길, 바닷가의 달빛 같은 장면이에요.",
+    "tagline": "사진 속 한순간을 레트로 게임 세계의 고요한 한 화면으로 압축해요. 낮은 해상도와 부드러운 색면, 넉넉한 여백이 어우러져요.",
     "look": "주인공은 저해상도 픽셀로 줄어, 몇 가지 부드러운 색면과 분명한 실루엣으로 짜이고 약간의 디더링과 입자가 더해집니다. 사진에 픽셀 필터를 씌운 것이 아니라 기억 속 레트로 게임 세계의 조용한 한순간처럼 보입니다. 사진에서 가장 생기 있는 색을 안개 낀 파랑, 연한 하늘색, 민트 그린, 크림 노랑, 따뜻한 베이지, 부드러운 분홍으로 바꿔 대비는 낮고 맑고 따뜻하게 둡니다. 주인공은 작게, 중심에서 벗어나거나 멀리 밀려나고 하늘, 안개, 수면, 여백이 화면 대부분을 차지합니다. 픽셀 서체나 작은 설명을 한 줄 넣을 수 있습니다.",
-    "traits": ["분위기 픽셀 아트", "저해상도", "부드러운 색면", "실루엣", "넓은 여백", "레트로 파스텔"],
+    "traits": ["분위기 있는 픽셀 아트", "저해상도", "부드러운 색면", "실루엣", "넉넉한 여백", "레트로 파스텔"],
     "good": [
       "실루엣이 분명하고 하늘이나 물이 있는 장면: 호숫가 오두막, 바다 위 등대, 능선 위의 사람, 다리",
       "조용하고 조금 쓸쓸한 순간: 해 질 녘 기차역, 안개 속 나무, 텅 빈 해변",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "بكسل الأجواء",
-    "tagline": "يضغط لحظة من صورتك في مربع هادئ من عالم ألعاب قديم: دقة منخفضة وكتل لونية ناعمة ومساحات مفتوحة واسعة.",
+    "name": "مشهد باستيلي ضبابي · تنقيط بكسلي · شاشة توقف لحاسوب قديم",
+    "old_name": "بكسل الأجواء",
+    "open": "تحوّل المشهد إلى مربعات بكسلية صغيرة بأزرق ضبابي وأصفر حليبي، كأن المرء يتصفح ألبوماً قديماً من خلف زجاج مصنفر. تُترك مساحة واسعة من السماء فارغة، وتتراجع الكلمات الصغيرة إلى الزاوية.",
+    "points": [
+      {
+        "title": "الموضع تغيّر، والكوخ هو نفسه",
+        "text": "في صورة البحيرة الثلجية، انتقل الكوخ الخشبي ذو السقف المدبب إلى جهة اليمين، وصارت أشجار الصنوبر الطويلة أقصر. تحوّلت الجدران الخشبية ومنحدر الثلج إلى كتل بكسلية خشنة، لكن السقف المدبب وانعكاسه على البحيرة بقيا كما هما. ما دامت هاتان العلامتان محفوظتين، يظل واضحاً أنه الكوخ نفسه.",
+        "sample": "sample-02.png"
+      },
+      {
+        "title": "انعكاس يصل إلى القمر",
+        "text": "في صورة البحر والقمر، تبدو مساحة كبيرة من الصورة فارغة، مع أن الصلة بين الأشخاص والمنظر محكمة. يمدّ الشخص الأوسط بين الأشخاص الثلاثة يده أفقياً نحو انعكاس ضوء القمر على البحر. يمتد الانعكاس صعوداً إلى البدر، وهكذا يتصل الشخص بالقمر عبر مساحة كبيرة من البحر.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "كيف تبدو لوحة البكسل أقل جموداً؟ ابدأ بلوحة ألوان محدودة، وحوّل الألوان الأصلية إلى درجات باهتة مثل الأزرق الضبابي والأصفر الحليبي. ثم استخدم التنقيط البكسلي عند حواف السحب؛ فالمربعات الصغيرة المتناوبة تجعل الحدود تتلاشى تدريجياً وتجعل الكتل اللونية أكثر نعومة.",
+    "trick_prompt": "لوحة بكسلية منخفضة الدقة، عنصر رئيسي صغير، ومساحة فارغة واسعة. استخرج الألوان الغالبة من الصورة الأصلية وحوّلها إلى لوحة ألوان باستيلية محدودة من الأزرق الضبابي والأصفر الحليبي والوردي الناعم. استخدم التنقيط البكسلي عند حواف السحب، وأضف كلمات بكسلية صغيرة في الزاوية.",
+    "when": "صور المناظر الطبيعية التي تشغل فيها السماء أو سطح الماء أو الضباب معظم المشهد: كوخ خشبي وسط الثلج، أو طريق ترابي عند الغسق، أو ضوء القمر على الساحل.",
+    "tagline": "يحوّل لحظةً من الصورة إلى مشهد هادئ من عالم ألعاب قديمة، بدقة منخفضة وكتل لونية ناعمة ومساحة واسعة فارغة.",
     "look": "يُختزل العنصر إلى بكسلات منخفضة الدقة، مبنية من كتل لونية ناعمة قليلة وظلّ واضح مع شيء من التنقيط والحبيبات، كأنه لحظة هادئة من عالم لعبة قديمة في الذاكرة، لا صورة مرّت عبر مرشّح بكسل. تتحول أكثر ألوان الصورة حيوية إلى أزرق ضبابي وسماوي باهت وأخضر نعناعي وأصفر كريمي وبيج دافئ ووردي ناعم، بتباين منخفض وصفاء ودفء. العنصر صغير أو بعيد عن المركز أو مدفوع إلى البعيد، بينما تملأ السماء أو الضباب أو الماء أو الفراغ معظم الصورة. يمكن إضافة سطر قصير بخط بكسلي أو تسمية صغيرة دقيقة.",
-    "traits": ["فن بكسل الأجواء", "دقة منخفضة", "كتل لونية ناعمة", "ظلّ واضح", "فراغ واسع", "باستيل قديم"],
+    "traits": ["فن بكسلي هادئ", "دقة منخفضة", "كتل لونية ناعمة", "صورة ظلية", "مساحة سلبية واسعة", "ألوان باستيلية بطابع قديم"],
     "good": [
       "مشاهد بظلّ واضح وسماء أو ماء: كوخ على بحيرة، منارة في البحر، شخص على قمة تلّ، جسر",
       "لحظات هادئة فيها شيء من الوحدة: محطة عند الغروب، شجرة في الضباب، شاطئ خالٍ",
